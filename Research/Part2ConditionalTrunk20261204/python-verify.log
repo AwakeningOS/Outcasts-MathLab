@@ -1,0 +1,6 @@
+[1/5] PASS: G_p least odd-prime QNR ell >= 11 and V_p edge-closure verified on 511 hard primes <= 200,000.
+[2/5] PASS: Form II dual-multiplier law (332 tuples) and Twin-Branch Coincidence on all 4 #181 primes verified.
+[3/5] PASS: Exact cube-root window minima (st = 6, 6, 12, 5), total hits (3, 13, 13, 7), and QR-prime b=331 rescue verified.
+[4/5] PASS: All 93,457 hard primes <= 5e7 scanned: H_win1_comp fails=215, H_win3_comp fails=9 (min 3361, max 32896249), H_mirror_log fails=0 (max TypeI=14, TypeII=14, Either=11).
+[5/5] PASS: Counting comparison on 6 hard primes <= 3,000 (PD ternary x^2+y^2+2z^2=p reps=976, unordered ESC triples=104; PD sum <= 10,000 is 7968).
+ALL CHECKS PASSED in 153.09s.

@@ -1,0 +1,30 @@
+'twin_form1_sound' depends on axioms: [propext, Quot.sound]
+'twin_form2_sound' depends on axioms: [propext, Quot.sound]
+'twin_form1_complete' depends on axioms: [propext, Quot.sound]
+'twin_form2_complete' depends on axioms: [propext, Quot.sound]
+'esc_no_zero_or_three_p_div' depends on axioms: [propext, Quot.sound]
+'twin_form1_deg2_engine' depends on axioms: [propext, Quot.sound]
+'ell13_mod5_four_esc_complete' depends on axioms: [propext, Quot.sound]
+'branch_169_171_mod19_eight_closed_form' depends on axioms: [propext, Quot.sound]
+'ell13_mod21840_68_of_72' depends on axioms: [propext, Quot.sound]
+'mod6_one_equality_witness_sq' depends on axioms: [propext, Quot.sound]
+'mod6_one_general_qr_sharp_lock' depends on axioms: [propext, Quot.sound]
+'mod6_one_s_plus4_qnr_reductions' depends on axioms: [propext, Quot.sound]
+'mod6_one_composite_plus_six_zero_free' depends on axioms: [propext, Quot.sound]
+'transfer_mod12_eleven_plus3' depends on axioms: [propext, Quot.sound]
+'quotient_sign_exclusivity' does not depend on any axioms
+'witness_173593785289_Vp_gt_23_408' does not depend on any axioms
+'witness_167235119209_b59_k7' does not depend on any axioms
+'twin_canonical_gcd_invariants' depends on axioms: [propext, Quot.sound]
+'type2_shift_iff_twin_form2' depends on axioms: [propext, Quot.sound]
+'type1_shift_to_twin_form1' depends on axioms: [propext, Quot.sound]
+'twin_form1_dual_shifts_identity' depends on axioms: [propext, Quot.sound]
+'salez_14a_unrestricted_sound' depends on axioms: [propext, Quot.sound]
+'salez_15d_unrestricted_sound' depends on axioms: [propext, Quot.sound]
+'witness_124489_salez14a_gcd2' does not depend on any axioms
+'type2_budget_bound' depends on axioms: [propext, Quot.sound]
+'type2_46classes_complete_le_80' depends on axioms: [propext, Classical.choice, Quot.sound]
+'swapped_divisor_condition_iff' depends on axioms: [propext]
+'auto_div_91_on_p_plus_6' depends on axioms: [propext, Quot.sound]
+'rescue_181_counterexample1_smooth_st6' does not depend on any axioms
+'rescue_181_counterexamples_tau3_and_smooth' does not depend on any axioms
