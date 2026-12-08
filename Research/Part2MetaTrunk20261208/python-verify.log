@@ -1,0 +1,9 @@
+[PASS] Hard primes <= 50000000: 93457 (t=1 V_p Type II hits: 93457/93457)
+[PASS] Sharp bounds 11c <= p+36 & 19c <= p+100 (outside mod 11 in {7,8,10}) + Reciprocity Sign Law (25000 checks): 0 violations
+[PASS] Root-failing counts: two_branch=7209, type2_only=14055
+       Root distribution (7,209): [(17, 4575), (11, 729), (19, 722), (13, 683), (29, 267), (41, 106), (37, 44), (23, 30), (31, 24), (43, 23), (53, 3), (47, 2), (67, 1)]
+[PASS] F_loc(Tq+2) two-branch exceptions: [2521, 8761, 31249] (matches >>14/>>15)
+[PASS] F_loc(Tq+26) exceptions: two_branch=0/7209, type2_only=0/14055 (0 exceptions, zero factorization of x_t)
+[PASS] Pure-Init Lean Thms 22+23 (single sink q=23, t=1 Type II): 2662/7209 (36.93%), including ell=17: 1780/4575
+[PASS] General Auto-Divisor Thm 20 + F+ (mod 20160, t=1): S7=6491/7209 (90.04%), S19=6948/7209 (96.38%)
+[ALL VERIFICATIONS PASSED in 35.37s]
