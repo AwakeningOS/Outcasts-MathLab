@@ -157,7 +157,7 @@ fork の Q 検査（`Research/QR11Bit20261010/`）で、(1,22) は p ≡ 10 (mod
 | `es_all_of_TypeIITarget` | `TypeIITarget` なら n ≥ 2 の全部で ES（`es_all_iff_hard_primes` 経由） |
 | `residue_target_false` | d₂ = 1 版の目標は偽（2521） |
 
-- `TypeIITarget` は ES より強い命題です（Type I の解しか持たない素数があれば偽）。`es_all_of_typeII`（Dahan の証人の形）と同じ強さの言い換えで、逆向き（Type II の解 ⇒ 二約数の形）は Lean にしていません。
+- `TypeIITarget` は ES より強い命題です（Type I の解しか持たない素数があれば偽）。`es_all_of_typeII`（Dahan の証人の形）と同じく Type II の解の存在を述べる形です。2 つの目標の同値も、逆向き（Type II の解 ⇒ 二約数の形）も Lean にしていません。
 - d₂ = 1 の族は、法を動かして平均する方針（「ある e で −p mod 4e が e + 1 を割る」）を調べたときに出た形です。20 万未満のハード素数では空になるのは 2521 と 66529 だけで、PR #4 の u = 1 の候補の反例と同じ素数です（66529 は Lean にしていません）。
 
 ## 出典
