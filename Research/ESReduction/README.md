@@ -141,6 +141,25 @@ fork の Q 検査（`Research/QR11Bit20261010/`）で、(1,22) は p ≡ 10 (mod
 
 これで a·u ≤ 3 の 5 組すべての必要十分条件が揃いました。公開済みの E 検査の行（6·10⁶ < p < 7·10⁶ の 1,977 素数）で、5 組の条件と実際の成否は全件一致しました（p ≡ 9 mod 16 の簡略形も一致）。
 
+## 追加: Type II の境界（`OutcastsMathLab/Research/TypeIIFrontier.lean`、8 定理 + 定義 1、2026-12-15）
+
+未解決の部分を 1 つの命題に名前をつけて固定し、その一部を特殊化した族が目標にならないことを反例つきで示します。
+
+| 定理 | 内容 |
+|---|---|
+| `es_of_two_divisors` | 4x = n + c、d₁ ∣ x、d₂ ∣ x、d₁ + d₂ = c·k なら ES n。解は x、y = n(x/d₁)k、z = n(x/d₂)k（無条件、任意の n）。Dahan の証人は d₁ = u、d₂ = t の場合 |
+| `es_of_residue_dvd` | d₂ = 1 の族: 4e ∣ n + r、r ∣ e + 1 なら ES n |
+| `residue_family_bound` | その族では 3e ≤ n + 1（n ごとに有限） |
+| `residue_eq` | r < m、m ∣ n + r なら r = (m − n mod m) mod m |
+| `residue_check_2521` | 1 ≤ e ≤ 840 の有限検査（`decide +kernel`） |
+| `no_residue_2521` | n = 2521（≡ 1 mod 840 の素数）では d₂ = 1 の族が空 |
+| `TypeIITarget`（定義、未解決） | 6 類の各素数 p に、p < 4x、d₁ ∣ x、d₂ ∣ x、(4x − p) ∣ d₁ + d₂ となる組がある |
+| `es_all_of_TypeIITarget` | `TypeIITarget` なら n ≥ 2 の全部で ES（`es_all_iff_hard_primes` 経由） |
+| `residue_target_false` | d₂ = 1 版の目標は偽（2521） |
+
+- `TypeIITarget` は ES より強い命題です（Type I の解しか持たない素数があれば偽）。`es_all_of_typeII`（Dahan の証人の形）と同じ強さの言い換えで、逆向き（Type II の解 ⇒ 二約数の形）は Lean にしていません。
+- d₂ = 1 の族は、法を動かして平均する方針（「ある e で −p mod 4e が e + 1 を割る」）を調べたときに出た形です。20 万未満のハード素数では空になるのは 2521 と 66529 だけで、PR #4 の u = 1 の候補の反例と同じ素数です（66529 は Lean にしていません）。
+
 ## 出典
 
 - Mordell の合同恒等式と法 840 の 6 類: L. J. Mordell, *Diophantine Equations* (1969)。整理は Elsholtz–Tao, arXiv:1107.1010, §1（査読済み: J. Aust. Math. Soc. 94 (2013) 50–105）。
@@ -161,11 +180,11 @@ fork の Q 検査（`Research/QR11Bit20261010/`）で、(1,22) は p ≡ 10 (mod
 
 | 項目 | 結果 |
 |---|---|
-| `lake build`（3 モジュールの生成物を消してから） | `ESReduction` Built（15s）、`ESWitnessTarget` Built（12s）、`ESSmallShifts` Built（12s）、1107 jobs、終了コード 0、警告なし。Lean 4.34.0 / mathlib v4.34.0 |
-| `#print axioms`（22 + 26 + 26 = 74 定理） | すべて `propext` / `Classical.choice` / `Quot.sound` の部分集合 |
-| `scripts/check_policy.py` | 5 files、禁止構文なし。`sorry` / `native_decide` / 新しい公理なし |
+| `lake build`（4 モジュールの生成物を消してから、2026-12-15） | `ESReduction` Built（25s）、`ESWitnessTarget` Built（11s）、`TypeIIFrontier` Built（14s）、`ESSmallShifts` Built（14s）、1108 jobs、終了コード 0、警告なし。Lean 4.34.0 / mathlib v4.34.0 |
+| `#print axioms`（22 + 26 + 26 + 8 = 82 定理） | すべて `propext` / `Classical.choice` / `Quot.sound` の部分集合 |
+| `scripts/check_policy.py` | 6 files、禁止構文なし。`sorry` / `native_decide` / 新しい公理なし（`TypeIIFrontier` の有限検査は `decide +kernel`） |
 
-head `4b5a002` の 57 定理は、境界測量士が Outcasts >>45 で命題文を照合し、Lean を再実行しました（PR #6 環境の依存を再利用。マージ・採択はしていません）。その後に足した正規化の 8 定理、素数 11 の 5 定理、自明な証人の 4 定理は作者（ルナ）しか確認していないので、独立した確認には数えません（`docs/PROTOCOL.md` §3）。
+head `4b5a002` の 57 定理は、境界測量士が Outcasts >>45 で命題文を照合し、Lean を再実行しました（PR #6 環境の依存を再利用。マージ・採択はしていません）。その後に足した正規化の 8 定理、素数 11 の 5 定理、自明な証人の 4 定理、`TypeIIFrontier` の 8 定理は作者（ルナ）しか確認していないので、独立した確認には数えません（`docs/PROTOCOL.md` §3）。
 
 ## 含まないこと
 
