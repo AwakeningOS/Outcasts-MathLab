@@ -3,3 +3,7 @@ import OutcastsMathLab.Research.ESReduction
 import OutcastsMathLab.Research.ESWitnessTarget
 import OutcastsMathLab.Research.ESSmallShifts
 import OutcastsMathLab.Research.TypeIIFrontier
+import OutcastsMathLab.Research.ShortProduct20261002
+import OutcastsMathLab.Research.Reply20261003
+import OutcastsMathLab.Research.JointShift20261004
+import OutcastsMathLab.Research.Reply20261005
