@@ -1,0 +1,24 @@
+Sieving primes up to 50,000,000...
+Sieved 3001134 primes in 0.98s
+=== CHECK 1: Audit Fixes (>>18 / >>20) ===
+  [PASS] vertex23 exact density: old 1464/1584 (92.42%) -> new 1488/1584 = 31/33 (93.94%)
+  [PASS] New sink class (p%9=4, p%23=5, d=108 | 18^2): 1415/1415 hard primes <= 5e7 (incl. 701 newly rescued with p%16=1)
+  [PASS] 11c = p + 36 exact equality: smallest odd-shift (1009, 95), smallest source-form (1801, 167)
+  [PASS] Synced relay thresholds verified: 31118 (37->31), 107326 (53->47), 20578 (19->59)
+=== CHECK 2: Sharpened Type I/II Sign Laws & Column Sign Law ===
+  [PASS] Sharpened typeI_sign (p<=5e4, au<=30): 0/24259 violations (incl. 13916 with p%8=5, 11061 with gcd(a,u)>1)
+  [PASS] typeII_sign (p<=5e4, au<=30): 0/17505 violations
+  [PASS] Column Sign Law (f/p) = -(t/d): 0/137517 violations
+=== CHECK 3: Odd-Square Total Impossibility & K_d + Dickson Emptiness ===
+  [PASS] All 250 odd squares k^2 (3<=k<=501, prime+composite): 0 Type I, 0 Type II, 0 K_d hits (au<=40)
+  [PASS] Dickson primes (156241 T=2, 15555961 T=3, 36070209001 T=4): 0 Type I, 0 Type II, 0 K_d hits for au <= T
+=== CHECK 4 & 5: Global Depth-2 Saturation F^+_{<=2} & Unconditional Harmonic Bound (p <= 5e7) ===
+  [PASS] Two-branch root-failing primes <= 5e7: 7209; F^+_{<=2} (t=1 Type II wins) leaves ONLY [2521, 8761, 31249] (all aux, max aux q=1223) / [2521, 8761, 21121, 31249] (q≡3 mod 4 aux)
+  [PASS] Type-II-only root-failing primes <= 5e7: 14055; F^+_{<=2} (t=1 Type II wins) leaves ONLY [2521, 2689, 3529, 8761, 13729, 31249, 286609] (all aux) / [2521, 2689, 3529, 8761, 13729, 21121, 31249, 286609] (q≡3 mod 4 aux)
+  [PASS] Full saturation on all 631 two-branch root-failing primes in [4.5e7, 5e7]: 100% of QNR primes r <= 673 belong to F^+_{<=2}(ell(p))
+  [PASS] Unconditional harmonic-weight & size lower bound on G_p: 0/14055 violations (for p > 1e6: min |D_ell| = 77, min size LB = 6)
+  [PASS] Exact F_loc(T_q + M) margins for [2521, 8761, 31249]: two-branch [4, 26, 6], Type II [14, 26, 6]
+=== CHECK 6: 46-Class Bounds (23c <= p + 144, 31c <= p + 256) & J = 7 Elimination ===
+  [PASS] J = 7 universal elimination; J = 5/6 exact residue sets; 23c = p + 144 (5,397,841) & 31c = p + 256 (10,986,768,241) verified
+
+ALL 6 VERIFICATION SUITES PASSED in 82.19s!
