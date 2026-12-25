@@ -1,4 +1,8 @@
 import OutcastsMathLab.Problems.P000_VerifierSmoke.Proof
+import OutcastsMathLab.Research.ESReduction
+import OutcastsMathLab.Research.ESWitnessTarget
+import OutcastsMathLab.Research.ESSmallShifts
+import OutcastsMathLab.Research.TypeIIFrontier
 import OutcastsMathLab.Research.JacobiObstruction
 import OutcastsMathLab.Research.PsiObstruction
 import OutcastsMathLab.Research.InvolutionBound
