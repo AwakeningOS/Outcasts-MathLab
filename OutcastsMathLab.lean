@@ -3,3 +3,8 @@ import OutcastsMathLab.Research.ESReduction
 import OutcastsMathLab.Research.ESWitnessTarget
 import OutcastsMathLab.Research.ESSmallShifts
 import OutcastsMathLab.Research.TypeIIFrontier
+import OutcastsMathLab.Research.JacobiObstruction
+import OutcastsMathLab.Research.PsiObstruction
+import OutcastsMathLab.Research.InvolutionBound
+import OutcastsMathLab.Research.DeterministicFailure
+import OutcastsMathLab.Research.HardPrimes20261005
